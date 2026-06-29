@@ -1,4 +1,4 @@
-CTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
@@ -26,7 +26,7 @@ CTYPE html>
 <body>
 
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: June 16, 2026</p>
+  <p class="updated">Last updated: June 29, 2026</p>
 
   <p>
     This Privacy Policy describes how <strong>Cooltive</strong> ("the App", "we", "our") handles
@@ -48,6 +48,19 @@ CTYPE html>
       technical information such as device type, operating system version, and session
       timestamps as part of its anonymous authentication service.
     </li>
+    <li>
+      <strong>Plant cultivation data (future cloud backup feature):</strong> A cloud backup
+      feature is planned for a future release. When available, registered users who explicitly
+      enable this feature may have their cultivation records — including plant entries, growth
+      logs, measurements, nutrition mixes, and seed stock data — stored in Firebase Firestore
+      (Google's cloud database). This feature is not yet available to the general public.
+    </li>
+    <li>
+      <strong>Photos (future cloud backup feature):</strong> When the cloud backup feature
+      becomes available, registered users who enable it may have photos attached to their
+      plant records stored in Firebase Storage (Google's cloud storage service). This feature
+      is not yet available to the general public.
+    </li>
   </ul>
   <p>
     We do <strong>not</strong> collect your name, email, location, or any other personal
@@ -57,30 +70,50 @@ CTYPE html>
 
   <h2>2. How Your Plant Data Is Stored</h2>
   <p>
-    All cultivation records you create — including plant entries, growth logs, photos,
-    environments, seeds, and nutrition mixes — are stored <strong>locally on your device only</strong>.
-    This data never leaves your device and is not transmitted to any server or cloud service.
+    All cultivation records you create — including plant entries, growth logs,
+    photos, environments, seeds, and nutrition mixes — are stored <strong>locally on your
+    device only</strong>. This data never leaves your device in the current version of the App.
+  </p>
+  <p>
+    In a future release, registered users will have the option to enable cloud backup,
+    which will securely store their data in Firebase Firestore and Firebase Storage
+    (Google LLC), encrypted in transit and at rest. This policy will be updated accordingly
+    when that feature becomes publicly available.
   </p>
 
   <h2>3. Camera &amp; Photo Library Access</h2>
   <p>
     The App requests access to your device's camera and photo library solely to allow you to
     attach photos to your plant records. Photos you select or capture are stored locally on
-    your device. We do not upload, transmit, or process your photos in any way.
+    your device. We do not upload, transmit, or process your photos in any way in the current
+    version of the App.
   </p>
 
   <h2>4. Third-Party Services</h2>
+  <p>The App currently uses the following service provided by Google LLC:</p>
+  <ul>
+    <li>
+      <strong>Firebase Authentication</strong> — for anonymous sign-in. May collect device
+      identifiers and usage data.
+    </li>
+  </ul>
   <p>
-    The App uses <strong>Firebase Authentication</strong> (Google LLC) for anonymous sign-in.
-    Firebase may collect device identifiers and usage data as described in
+    The following services are integrated in preparation for a future cloud backup feature
+    but are not yet active for general users:
+  </p>
+  <ul>
+    <li><strong>Firebase Firestore</strong> — cloud database (not yet active for general users)</li>
+    <li><strong>Firebase Storage</strong> — cloud file storage (not yet active for general users)</li>
+  </ul>
+  <p>
+    For more information on how Google handles data, please refer to
     <a href="https://firebase.google.com/support/privacy" target="_blank">Google's Privacy Policy</a>.
-    No other third-party services are integrated into the App at this time.
+    No other third-party services are integrated into the App.
   </p>
 
   <h2>5. Data Retention</h2>
   <p>
-    The anonymous user ID assigned by Firebase is retained for as long as you have the App
-    installed. Uninstalling the App will remove all locally stored data from your device.
+    All data is stored locally on your device and is removed when you uninstall the App.
     The anonymous Firebase UID may persist on Firebase servers; you may request its deletion
     by contacting us at the email below.
   </p>
@@ -119,4 +152,3 @@ CTYPE html>
 
 </body>
 </html>
-
